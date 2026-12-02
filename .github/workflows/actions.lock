@@ -11,7 +11,7 @@ workflows:
         - 'actions/checkout@v7.0.1'
         - 'actions/setup-python@v7.1.0'
         - 'github/codeql-action@v4.39.4'
-        - 'step-security/harden-runner@v2.23.0'
+        - 'step-security/harden-runner@v2.24.0'
 dependencies:
     'actions/checkout@v7.0.1':
         ref: 'v7.0.1'
@@ -38,8 +38,8 @@ dependencies:
         commit: 'sha1-30375c66a4eea26614e0d39710365f22f8b0af57'
         owner_id: 6154722
         repo_id: 237360465
-    'step-security/harden-runner@v2.23.0':
-        ref: 'v2.23.0'
-        commit: 'sha1-aebdcf6156ab6691adf63218240e476564a1ed4c'
+    'step-security/harden-runner@v2.24.0':
+        ref: 'v2.24.0'
+        commit: 'sha1-a0aec960f8e7f7f2a0335a089fb53d28a4bedeab'
         owner_id: 88700172
         repo_id: 422287306
